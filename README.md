@@ -1,11 +1,4 @@
 
-<a href="https://www.linkedin.com/in/jungmin-s/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://noir1458.github.io/">
-  <img src="https://img.shields.io/badge/Blog-D97706?style=flat-square&logo=rss&logoColor=white" alt="Blog" />
-</a>
-
 [![Solved.ac 프로필](https://mazassumnida.wtf/api/mini/generate_badge?handle=noir1458)](https://solved.ac/noir1458)
 [![noir1458](https://img.shields.io/endpoint?url=https%3A%2F%2Fatcoder-badges.now.sh%2Fapi%2Fatcoder%2Fjson%2Fnoir1458)](https://atcoder.jp/users/noir1458)
 
